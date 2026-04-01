@@ -775,8 +775,21 @@ body::after {
 
   .main-nav {
     flex-wrap: wrap;
-    gap: 8px 10px;
-    padding: 12px;
+    gap: 6px 8px;
+    padding: 10px 12px;
+  }
+
+  .main-nav a {
+    padding: 5px 8px;
+    font-size: 0.85rem;
+  }
+
+  .hero,
+  .projects-section,
+  .experience-section,
+  .skills-section,
+  .notes-section {
+    scroll-margin-top: 90px;
   }
 
   .hero {
@@ -875,8 +888,9 @@ body::after {
   }
 
   .hero-tags li {
-    width: 100%;
-    text-align: center;
+    padding: 7px 14px;
+    box-shadow: none;
+    font-size: 0.88rem;
   }
 
   .projects-section {
